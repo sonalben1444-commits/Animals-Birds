@@ -1,0 +1,6 @@
+{
+  "name": "Animal & Bird World",
+  "description": "An interactive, beautiful educational app for children to discover animals and birds through sounds, quizzes, games, and an AI Explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
